@@ -14,7 +14,9 @@
 $\texttt{\color{#DC143C}𝚁𝚎𝚗 . 刃}$
  
 <div allign=left></details>
-$\texttt{\color{#DC143C}Give Ren a skin.}$ <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=publish-editor" target="_blank">Pony-Gifting<a/> </details>
+$\texttt{\color{#DC143C}Give Ren a skin.}$ 
+ 
+ <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=publish-editor" target="_blank">Pony-Gifting<a/> </details>
 
 <p align="Right">
 <img width="294" height="309" alt="image" src="https://github.com/user-attachments/assets/9e49a2cd-ad99-4625-93cc-6e414d768453" />
