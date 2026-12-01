@@ -6,12 +6,15 @@
 
 
 
+
 <img width="1164" height="466" alt="Untitled122_20261114031947" src="https://github.com/user-attachments/assets/9d8189f8-4768-4f94-b9aa-45ca530b069a" />
 
 
 <p align="center">
 $\texttt{\color{#DC143C}𝚁𝚎𝚗 . 刃}$
-
+ 
+<div allign=left></details>
+$\texttt{\color{#DC143C}Give Ren a skin.}$ <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=publish-editor" target="_blank">Pony-Gifting<a/> </details>
 
 <p align="Right">
 <img width="294" height="309" alt="image" src="https://github.com/user-attachments/assets/9e49a2cd-ad99-4625-93cc-6e414d768453" />
