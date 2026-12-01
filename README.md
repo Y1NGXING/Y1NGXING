@@ -13,8 +13,8 @@
 <p align="center">
 $\texttt{\color{#DC143C}𝚁𝚎𝚗 . 刃}$
  
-<div allign="left">
-$\texttt{\color{#DC143C}Gifting}$  
+ <p align="center">
+$\texttt{\color{#DC143C}Mail Box:}$
  <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=dialog" target="_blank">Pony-Gifting<a/> </details>
 
 <p align="Right">
