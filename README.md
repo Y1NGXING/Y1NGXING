@@ -49,8 +49,9 @@ $\texttt{\color{#DC143C}Mail Box:}$
 <a href="https://github.com/furiosoreplicas" target="_blank">furiosoreplicas<a/>
 <a href="https://github.com/XNPXO" target="_blank">XNPXO<a/>
 <a href="https://github.com/eclipsedstarlight" target="_blank">eclipsedstarlight<a/>
-<a href="https://github.com/TWXSTEDS41NT" target="_blank">TWXSTEDS41NT<a/> </details>
-
+<a href="https://github.com/TWXSTEDS41NT" target="_blank">TWXSTEDS41NT<a/>
+<a href="https://github.com/Apotheosisrelic" target="_blank">Apotheosisrelic<a/> 
+<a href="https://github.com/FoxiansTale" target="_blank">FoxiansTale<a/> </details>
 
 
 [<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/293bc14d-e205-4cc3-b30c-e9ab2f72ade0" />](https://deathfollowsby.atabook.org) [<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/2c43a9f1-25da-447b-a69a-9db8635d2329" />](https://deathfollowsby.carrd.co) [<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/0807c58b-8481-4d56-b184-3cc457067463" />](https://vlry.straw.page)
