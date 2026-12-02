@@ -37,7 +37,10 @@ $\texttt{\color{#DC143C}Mail Box:}$
 <img width="294" height="309" alt="image" src="https://github.com/user-attachments/assets/cddcd802-d967-4949-b076-e624b70d6d98" />
 
 
- 
+ <details><summary>$\color{#880808}{\textsf{PT AWARDS}}$</summary>
+  
+  <p align="Center">
+<a href="https://github.com/marvelous-pt" target="_blank">marvelous-pt<a/> </details>
 
 
 
