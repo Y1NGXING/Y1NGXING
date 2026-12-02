@@ -17,6 +17,13 @@ $\texttt{\color{#DC143C}𝚁𝚎𝚗 . 刃}$
 $\texttt{\color{#DC143C}Mail Box:}$
  <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=dialog" target="_blank">Pony-Gifting<a/> </details>
 
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=155c5zu7o4nk3yhz3bwr7dmj5&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=155c5zu7o4nk3yhz3bwr7dmj5&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=true&hide_remaster=false&bar_color=9e0000&bar_color_cover=true">
+  </a>
+</p>
+
+
 <p align="Right">
 <img width="294" height="309" alt="image" src="https://github.com/user-attachments/assets/9e49a2cd-ad99-4625-93cc-6e414d768453" />
 
