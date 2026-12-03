@@ -12,17 +12,22 @@
 
 
 <p align="center">
-$\texttt{\color{#DC143C}𝚁𝚎𝚗 . 刃}$
+$\texttt{\color{#DC143C}ℜ𝔢𝔫 . 刃}$
  
  <p align="center">
 $\texttt{\color{#DC143C}Mail Box:}$
- <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=dialog" target="_blank">Pony-Gifting<a/> </details>
+ <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=dialog" target="_blank">𝕻𝖔𝖓𝖞 𝕲𝖎𝖋𝖙𝖎𝖓𝖌<a/> </details>
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=155c5zu7o4nk3yhz3bwr7dmj5&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=155c5zu7o4nk3yhz3bwr7dmj5&cover_image=true&theme=natemoo-re&show_offline=true&background_color=330000&interchange=false&profanity=false&hide_remaster=false&bar_color=9e0000&bar_color_cover=false">
   </a>
 </p>
+
+ <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&duration=9000&pause=900&color=800000&center=true&width=1000&lines=...+I+don't+know+you.+Consider+that+a+good+thing.;I'll+catch+you+soon.;+Go.+When+the+mara+strikes,+you+don't+want+to+be+next+to+me.;By+banding+together,+we+reach+our+goals."" " />
+</p>
+
 
 
 <p align="Right">
