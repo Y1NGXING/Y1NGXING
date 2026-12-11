@@ -45,9 +45,8 @@ $\texttt{\color{#DC143C}Mail Box:}$
  <details><summary>$\color{#880808}{\textsf{PT AWARDS}}$</summary>
   
   <p align="Center">
-<a href="https://github.com/marvelous-pt" target="_blank">marvelous-pt<a/> </details>
-
-
+<a href="https://github.com/marvelous-pt" target="_blank">marvelous-pt<a/>
+<a href="https://github.com/pony-town-nominations" target="_blank">Pony-Town-Nominations<a/> </details>
 
 <details><summary>$\color{#880808}{\textsf{My Spider Lilies.}}$</summary>
     
